@@ -130,6 +130,37 @@ a{
     font-size: 24px;
     text-align: right;
 }
+/**CTA**/
+.cta-section{
+    color: white;
+}
+.cta-container{
+    display: flex;
+    align-items: center;
+    background-color: #3882F6;
+    justify-content: space-around;
+    height: 150px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#cta-header{
+    font-size: 32px;
+}
+#cta-info{
+    font-size: 18px;
+}
+#cta-btn{
+    height: 30px;
+    width: 120px;
+    color: white;
+    background-color: #3882F6;
+    border-color: white;
+    border-style:solid;
+    border-radius: 5px;
+    font-size: 18px;
+}
 
 /**FOOTER**/
 .footer{
